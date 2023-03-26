@@ -1,5 +1,5 @@
 # Welcome to the InventoryControl-CursedMod wiki!
-### Defoult config
+### Default config
 ```yml
 # List of roles, their items, and chance (Do not add a role if you want its inventory to be normal)
 inventory:
