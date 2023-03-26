@@ -1,1 +1,2 @@
-Welcome to the InventoryControl-CursedMod wiki!
+# Welcome to the InventoryControl-CursedMod wiki!
+***
